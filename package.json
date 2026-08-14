@@ -1,0 +1,15 @@
+{
+  "name": "msi-product-scraper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+      "scrape": "node src/scrape.js"
+  },
+  "keywords": [],
+  "author": "Viktoria <vika96karnauhova@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}
